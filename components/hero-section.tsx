@@ -91,7 +91,7 @@ export function HeroSection() {
                 </Link>
               </Button>
               <Button asChild size="lg" className="w-full bg-gradient-to-r from-amber-600 via-orange-600 to-amber-700 hover:from-amber-700 hover:to-orange-700 text-white font-black px-6 h-14 rounded-2xl text-xs sm:text-sm shadow-xl shadow-amber-600/20 transition-all hover:scale-[1.02] active:scale-95 border-0 justify-center uppercase tracking-wider">
-                <Link href="https://app.chesslang.com" target="_blank" className="flex items-center justify-center text-center">
+                <Link href="https://tcaonline.telanganachessacademy.com" target="_blank" className="flex items-center justify-center text-center">
                   <Users className="w-5 h-5 mr-2 shrink-0" />
                   <span>ONLINE CLASSROOM</span>
                 </Link>
