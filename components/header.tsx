@@ -27,7 +27,7 @@ export function Header() {
   const navItems: NavItem[] = [
     { name: "HOME", href: "/" },
     { name: "CLASSROOM", href: "https://tcaonline.telanganachessacademy.com", isExternal: true },
-    { name: "EVENTS", href: "/events" },
+    { name: "EVENTS", href: "https://tcachessevents.com/" },
     { name: "COURSE", href: "/courses" },
     { name: "OUR COACHES", href: "/coaches" },
     { name: "GALLERY", href: "/gallery" },
