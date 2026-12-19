@@ -85,7 +85,7 @@ export function HeroSection() {
             {/* ACTION BUTTONS */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
               <Button asChild size="lg" className="w-full bg-gradient-to-r from-blue-800 via-indigo-800 to-blue-900 hover:from-blue-900 hover:to-indigo-900 text-white font-black px-6 h-14 rounded-2xl text-xs sm:text-sm shadow-xl shadow-blue-900/20 transition-all hover:scale-[1.02] active:scale-95 border-0 justify-center uppercase tracking-wider">
-                <Link href="/events" className="flex items-center justify-center text-center">
+                <Link href="https://tcachessevents.com/" className="flex items-center justify-center text-center">
                   <Trophy className="w-5 h-5 mr-2 shrink-0 text-amber-400" />
                   <span>TOURNAMENTS & EVENTS</span>
                 </Link>
